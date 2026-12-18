@@ -1,0 +1,10 @@
+Item,Quantity,Notes
+Arduino Nano,1,ATmega328P development board
+Solar panel,1,Use a low-voltage panel for prototype testing
+Voltage divider resistors,4,Use measured values and suitable voltage/power ratings
+INA219 current sensor,1,Optional; confirm current and bus-voltage limits
+Power MOSFET or DC-DC stage,1,Must be rated for panel/battery voltage and current
+Fuse and holder,2,Correct DC ratings; place close to energy source
+Reverse-polarity protection,1,Select for system current and voltage
+Heatsink,As required,Thermal design based on measured losses
+Battery,1,Use only with chemistry-specific charging limits and protection
